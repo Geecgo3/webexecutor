@@ -1,0 +1,11 @@
+<textarea id="editor"></textarea>
+<button onclick="send()">Run</button>
+
+<script>
+function send() {
+    fetch("http://localhost:3000/execute", {
+        method: "POST",
+        body: document.getElementById("editor").value
+    });
+}
+</script>
